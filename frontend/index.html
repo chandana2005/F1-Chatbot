@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 Chatbot</title>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Application Script -->
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="chat-wrapper">
+    <!-- Header Section -->
+    <header class="chat-header">
+      <div class="header-content">
+        <h1 class="logo-title">F1 AI</h1>
+        <p class="subtitle">Your Formula 1 Assistant</p>
+      </div>
+    </header>
+
+    <!-- Main Chat Area -->
+    <main class="chat-main">
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite">
+        <!-- Default Welcome Message -->
+        <div class="message bot-message">
+          <div class="message-content">
+            <p>Hello! I'm your F1 assistant. Ask me anything about Formula 1.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Input Form Section -->
+    <footer class="chat-footer">
+      <form id="chat-form" class="chat-form">
+        <label for="user-input" class="visually-hidden">Your question</label>
+        <input 
+          type="text" 
+          id="user-input" 
+          class="chat-input" 
+          placeholder="Ask anything about Formula 1..." 
+          autocomplete="off"
+          required
+        >
+        <button type="submit" id="send-btn" class="send-button" aria-label="Send message">
+          Send
+        </button>
+      </form>
+      <p class="footer-attribution">Powered by Gemini AI</p>
+    </footer>
+  </div>
+</body>
+</html>
