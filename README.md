@@ -109,6 +109,14 @@ F1-Chatbot/
 └── check_next_race.py
 ```
 
+## 🖥️ Application Screenshots
+
+### AI Conversation
+![Chatbot Response](screenshots/Screenshot 2026-12-16 154456.png)
+
+### API Documentation
+![FastAPI Documentation](screenshots/Screenshot 2026-12-16 153925.png)
+
 ## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
